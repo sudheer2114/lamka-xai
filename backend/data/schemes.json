@@ -1,0 +1,845 @@
+[
+    {
+        "id": "tg_rythu_bandhu",
+        "scheme_name": "Rythu Bandhu (Farmer Investment Support Scheme)",
+        "state": "Telangana",
+        "category": "Agriculture",
+        "description": "Rythu Bandhu is a flagship scheme of the Telangana government providing investment support to farmers. \nIt provides \u20b910,000 per acre per year (\u20b95,000 per crop season for two seasons - Kharif and Rabi) directly to farmers' bank accounts. \nThis scheme was launched in 2018 and was the first of its kind in India.",
+        "eligibility": [
+            "Must be a farmer owning agricultural land in Telangana",
+            "Land must be registered in the farmer's name (pattadar)",
+            "Both resident and non-resident Telangana farmers are eligible",
+            "Tenant farmers are NOT eligible (only land owners)"
+        ],
+        "benefits": [
+            "\u20b910,000 per acre per year (\u20b95,000 \u00d7 2 seasons)",
+            "Direct Bank Transfer (DBT) to farmer's account",
+            "No upper limit on land holding",
+            "Amount credited before each crop season"
+        ],
+        "how_to_apply": "1. Visit your local Mandal Revenue Office (MRO)\n2. Ensure your land records are updated in Dharani portal\n3. Link your Aadhaar with your bank account\n4. Submit application at MRO or online via Dharani portal\n5. Verification by village agriculture officer",
+        "documents_required": [
+            "Pattadar Passbook (land document)",
+            "Aadhaar Card",
+            "Bank Account linked with Aadhaar",
+            "Mobile number linked with Aadhaar"
+        ],
+        "official_link": "https://treasury.telangana.gov.in/rythu-bandhu"
+    },
+    {
+        "id": "tg_rythu_bima",
+        "scheme_name": "Rythu Bima (Farmer Life Insurance)",
+        "state": "Telangana",
+        "category": "Agriculture",
+        "description": "Rythu Bima is a life insurance scheme for farmers in Telangana. \nThe state government pays the entire premium. In case of farmer's death (natural or accidental), the family receives \u20b95 lakhs.\nLaunched in 2018 alongside Rythu Bandhu.",
+        "eligibility": [
+            "All enrolled Rythu Bandhu beneficiaries aged 18-59 years",
+            "Must have land ownership in Telangana",
+            "Automatic enrollment for Rythu Bandhu beneficiaries"
+        ],
+        "benefits": [
+            "\u20b95,00,000 life insurance cover",
+            "Covers both natural and accidental death",
+            "Zero premium - fully paid by government",
+            "Cover continues till age 59"
+        ],
+        "how_to_apply": "Automatic enrollment for all Rythu Bandhu beneficiaries.\nNo separate application needed.\nNominee details collected during Rythu Bandhu registration.",
+        "documents_required": [
+            "Rythu Bandhu enrollment",
+            "Aadhaar Card",
+            "Nominee Aadhaar Card"
+        ],
+        "official_link": "https://treasury.telangana.gov.in/rythu-bima"
+    },
+    {
+        "id": "tg_kalyana_lakshmi",
+        "scheme_name": "Kalyana Lakshmi / Shadi Mubarak",
+        "state": "Telangana",
+        "category": "Women Welfare",
+        "description": "Kalyana Lakshmi (for Hindu families) and Shadi Mubarak (for Muslim families) provide financial assistance of \u20b91,00,116 for the marriage of daughters from poor families.\nThis helps families manage wedding expenses and promotes the welfare of the girl child.",
+        "eligibility": [
+            "Bride must be at least 18 years old",
+            "Family income should not exceed \u20b92 lakh per year",
+            "Bride's family should be resident of Telangana",
+            "Bride should be unmarried at time of application",
+            "Must belong to SC/ST/BC/Minority/EBC category"
+        ],
+        "benefits": [
+            "\u20b91,00,116 one-time financial assistance",
+            "Direct transfer to bride's bank account",
+            "Can be applied up to 1 year after marriage"
+        ],
+        "how_to_apply": "1. Apply online at Telangana ePASS portal or MeeSeva centers\n2. Submit application with all documents\n3. Verification by Tahsildar\n4. Approval and disbursement within 15 days of verification",
+        "documents_required": [
+            "Bride's Aadhaar Card",
+            "Age proof (SSC certificate/Birth certificate)",
+            "Income Certificate (from Tahsildar)",
+            "Caste Certificate",
+            "Marriage invitation card / certificate",
+            "Bank passbook (Bride's account)",
+            "Residence proof",
+            "Family photo with bride and parents"
+        ],
+        "official_link": "https://telanganaepass.cgg.gov.in"
+    },
+    {
+        "id": "tg_kcr_kit",
+        "scheme_name": "KCR Kit (Mother and Child Care)",
+        "state": "Telangana",
+        "category": "Healthcare",
+        "description": "KCR Kit scheme provides comprehensive support for pregnant women and newborns delivered in government hospitals.\nIt includes \u20b912,000 for baby girl or \u20b910,000 for baby boy, plus a kit with essential items for mother and baby.",
+        "eligibility": [
+            "Pregnant woman must be resident of Telangana",
+            "Delivery must be in government hospital",
+            "Must have Aadhaar card",
+            "Registration required during pregnancy"
+        ],
+        "benefits": [
+            "\u20b912,000 financial assistance for baby girl birth",
+            "\u20b910,000 financial assistance for baby boy birth",
+            "KCR Kit containing 16 essential items for mother and baby",
+            "Kit includes: Baby clothes, diapers, blanket, mosquito net, oil, soap, etc."
+        ],
+        "how_to_apply": "1. Register at government hospital during pregnancy\n2. Complete ANC (Antenatal Care) checkups\n3. Deliver at government hospital\n4. Amount credited within 48 hours of delivery",
+        "documents_required": [
+            "Mother's Aadhaar Card",
+            "Bank account details",
+            "Pregnancy registration card"
+        ],
+        "official_link": "https://kcrkit.telangana.gov.in"
+    },
+    {
+        "id": "ap_rythu_bharosa",
+        "scheme_name": "YSR Rythu Bharosa - PM Kisan",
+        "state": "Andhra Pradesh",
+        "category": "Agriculture",
+        "description": "YSR Rythu Bharosa provides investment support to farmers in Andhra Pradesh.\nCombined with PM Kisan, farmers receive \u20b913,500 per year. State provides \u20b97,500 and Central provides \u20b96,000.",
+        "eligibility": [
+            "Land-owning farmers in Andhra Pradesh",
+            "Land cultivators (including tenant farmers with proper documentation)",
+            "Should have valid land records",
+            "Bank account linked with Aadhaar"
+        ],
+        "benefits": [
+            "\u20b97,500 per year from AP government (\u20b92,500 \u00d7 3 installments)",
+            "\u20b96,000 per year from PM Kisan (\u20b92,000 \u00d7 3 installments)",
+            "Total \u20b913,500 per year per farmer",
+            "Direct Bank Transfer"
+        ],
+        "how_to_apply": "1. Visit village secretariat\n2. Enroll through YSR Janata Seva portal\n3. Submit land and bank documents\n4. Verification by village revenue officer",
+        "documents_required": [
+            "Land ownership documents (1-B, Adangal)",
+            "Aadhaar Card",
+            "Bank Account Passbook",
+            "Mobile number"
+        ],
+        "official_link": "https://ysrrythubharosa.ap.gov.in"
+    },
+    {
+        "id": "ap_amma_vodi",
+        "scheme_name": "Amma Vodi (Mother's Lap)",
+        "state": "Andhra Pradesh",
+        "category": "Education",
+        "description": "Amma Vodi provides \u20b915,000 per year to mothers/guardians of children studying in government and private schools (up to class 12).\nAims to ensure every child goes to school and reduce dropout rates.",
+        "eligibility": [
+            "Mother/guardian of child studying in Class 1 to Intermediate",
+            "Family should be below poverty line (White Ration Card holders)",
+            "Child should have 75% attendance",
+            "Should be resident of Andhra Pradesh"
+        ],
+        "benefits": [
+            "\u20b915,000 per year per child (mother receives)",
+            "Paid in one installment in January each year",
+            "Applicable for children in government and private aided schools",
+            "Multiple children in family eligible"
+        ],
+        "how_to_apply": "1. Automatic enrollment for eligible students\n2. School updates attendance records\n3. Verification through village secretariat\n4. Amount credited to mother's bank account",
+        "documents_required": [
+            "Mother's Aadhaar Card",
+            "Child's Aadhaar Card",
+            "White Ration Card",
+            "School ID card",
+            "Bank account (mother's name)"
+        ],
+        "official_link": "https://ammavodi.apcfss.in"
+    },
+    {
+        "id": "central_pm_kisan",
+        "scheme_name": "PM Kisan Samman Nidhi",
+        "state": "Central",
+        "category": "Agriculture",
+        "description": "Pradhan Mantri Kisan Samman Nidhi is a central government scheme providing income support to all landholding farmer families.\nFarmers receive \u20b96,000 per year in three equal installments of \u20b92,000 each, directly in their bank accounts.",
+        "eligibility": [
+            "All landholding farmer families in India",
+            "Land should be in farmer's name for cultivation",
+            "Excludes: Institutional landholders, farmer families with government jobs, income tax payers",
+            "Excludes: Professionals like doctors, engineers, lawyers, CAs"
+        ],
+        "benefits": [
+            "\u20b96,000 per year (\u20b92,000 \u00d7 3 installments)",
+            "Installments in April-July, August-November, December-March",
+            "Direct Bank Transfer (DBT)",
+            "No upper limit on land holding for eligibility"
+        ],
+        "how_to_apply": "1. Visit PM Kisan portal (pmkisan.gov.in)\n2. Click on 'New Farmer Registration'\n3. Enter Aadhaar number and select state\n4. Fill in land and bank details\n5. Submit and note registration number\nAlternative: Visit Common Service Center (CSC) or local agriculture office",
+        "documents_required": [
+            "Aadhaar Card",
+            "Land ownership documents (Khata/Khasra)",
+            "Bank account passbook",
+            "Mobile number"
+        ],
+        "official_link": "https://pmkisan.gov.in"
+    },
+    {
+        "id": "central_pm_awas_yojana",
+        "scheme_name": "PM Awas Yojana - Gramin (PMAY-G)",
+        "state": "Central",
+        "category": "Housing",
+        "description": "Pradhan Mantri Awas Yojana - Gramin provides financial assistance for construction of pucca houses to eligible rural households.\nBeneficiaries receive \u20b91.20 lakh in plain areas and \u20b91.30 lakh in hilly/difficult areas.",
+        "eligibility": [
+            "Households with no pucca house anywhere in India",
+            "Household should be in SECC 2011 data (BPL)",
+            "Priority: Houseless, single room kutcha house, SC/ST, minorities, widow-headed households",
+            "Should be below poverty line"
+        ],
+        "benefits": [
+            "\u20b91,20,000 for plain areas",
+            "\u20b91,30,000 for hilly/difficult/IAP areas",
+            "Additional \u20b912,000 for toilet under SBM",
+            "90/95 days of MGNREGA wages for construction",
+            "Loan facility up to \u20b970,000 at subsidized rates"
+        ],
+        "how_to_apply": "1. Check eligibility on PMAY-G portal (pmayg.nic.in)\n2. Apply through Gram Panchayat or Block Office\n3. Application verified through Gram Sabha\n4. Photo verification and geo-tagging of construction\n5. Installments released on construction milestones",
+        "documents_required": [
+            "Aadhaar Card",
+            "SECC 2011 inclusion proof",
+            "Bank Account details",
+            "Land ownership documents",
+            "Consent for construction"
+        ],
+        "official_link": "https://pmayg.nic.in"
+    },
+    {
+        "id": "central_ayushman_bharat",
+        "scheme_name": "Ayushman Bharat - PMJAY (Health Insurance)",
+        "state": "Central",
+        "category": "Healthcare",
+        "description": "Ayushman Bharat Pradhan Mantri Jan Arogya Yojana provides health cover of \u20b95 lakh per family per year for secondary and tertiary hospitalization.\nIt's the world's largest health insurance scheme covering over 50 crore beneficiaries.",
+        "eligibility": [
+            "Families identified based on SECC 2011 data",
+            "Rural: Deprivation criteria (kutcha house, no adult earning member, etc.)",
+            "Urban: Occupational criteria (rag pickers, beggars, construction workers, etc.)",
+            "No restrictions on family size, age, or pre-existing conditions"
+        ],
+        "benefits": [
+            "\u20b95,00,000 per family per year",
+            "Covers hospitalization expenses",
+            "Pre and post hospitalization expenses covered",
+            "Cashless treatment at empaneled hospitals",
+            "Over 1,500 medical packages covered",
+            "No cap on age or family size"
+        ],
+        "how_to_apply": "1. Check eligibility on mera.pmjay.gov.in using mobile/Aadhaar\n2. If eligible, visit nearest CSC or empaneled hospital\n3. Generate Ayushman Card with photo and fingerprint\n4. Card is valid at any empaneled hospital in India",
+        "documents_required": [
+            "Aadhaar Card (for verification)",
+            "Ration Card / SECC inclusion letter",
+            "Mobile number"
+        ],
+        "official_link": "https://pmjay.gov.in"
+    },
+    {
+        "id": "central_pm_ujjwala",
+        "scheme_name": "PM Ujjwala Yojana (Free LPG Connection)",
+        "state": "Central",
+        "category": "Energy",
+        "description": "Pradhan Mantri Ujjwala Yojana provides free LPG connections to women from Below Poverty Line (BPL) households.\nUnder Ujjwala 2.0, no documentation required for migrants - self-declaration is sufficient.",
+        "eligibility": [
+            "Women from BPL households",
+            "No LPG connection in the household already",
+            "Adult woman of the household should be applicant",
+            "Ujjwala 2.0: Migrants can apply with self-declaration"
+        ],
+        "benefits": [
+            "Free LPG connection (security deposit waived)",
+            "Free first refill and hotplate",
+            "Subsidy on refills (DBT)",
+            "EMI facility available for stove and first refill"
+        ],
+        "how_to_apply": "1. Visit nearest LPG distributor (HP, Bharat, Indane)\n2. Fill Ujjwala application form\n3. Submit KYC documents\n4. Connection released within 15 days",
+        "documents_required": [
+            "Aadhaar Card",
+            "BPL Ration Card / SECC inclusion",
+            "Bank Account passbook",
+            "Passport size photograph",
+            "Self-declaration for address (Ujjwala 2.0)"
+        ],
+        "official_link": "https://pmuy.gov.in"
+    },
+    {
+        "id": "central_sukanya_samriddhi",
+        "scheme_name": "Sukanya Samriddhi Yojana (Girl Child Savings)",
+        "state": "Central",
+        "category": "Women Welfare",
+        "description": "Sukanya Samriddhi Yojana is a savings scheme for the girl child offering high interest rates and tax benefits.\nParents can open account for daughters under 10 years and save for their education and marriage.",
+        "eligibility": [
+            "Girl child below 10 years of age",
+            "Only natural/legal guardian can open account",
+            "Maximum 2 accounts per family (1 per girl)",
+            "Twins/triplets are exception for 2-account rule"
+        ],
+        "benefits": [
+            "Current interest rate: 8.2% per annum (highest among small savings)",
+            "Tax deduction under Section 80C",
+            "Interest and maturity amount tax-free",
+            "Partial withdrawal allowed for education after 18 years",
+            "Maturity at 21 years or marriage after 18"
+        ],
+        "how_to_apply": "1. Visit any Post Office or authorized bank\n2. Fill account opening form\n3. Initial deposit minimum \u20b9250\n4. Maximum deposit \u20b91,50,000 per year",
+        "documents_required": [
+            "Birth certificate of girl child",
+            "Identity proof of guardian",
+            "Address proof",
+            "Passport size photos"
+        ],
+        "official_link": "https://www.india.gov.in/sukanya-samriddhi-yojna"
+    },
+    {
+        "id": "central_atal_pension",
+        "scheme_name": "Atal Pension Yojana",
+        "state": "Central",
+        "category": "Social Security",
+        "description": "Atal Pension Yojana provides guaranteed minimum pension of \u20b91,000 to \u20b95,000 per month after 60 years of age.\nDesigned for workers in unorganized sector who don't have access to pension schemes.",
+        "eligibility": [
+            "Indian citizens aged 18-40 years",
+            "Must have bank account linked with Aadhaar",
+            "Not member of any statutory social security scheme",
+            "Not income tax payer"
+        ],
+        "benefits": [
+            "Guaranteed pension: \u20b91,000 to \u20b95,000 per month based on contribution",
+            "Pension starts at age 60",
+            "Government co-contribution of 50% (for eligible subscribers joined before 2015)",
+            "Spouse receives same pension after subscriber's death",
+            "Nominee receives corpus after both deaths"
+        ],
+        "how_to_apply": "1. Visit bank branch where you have savings account\n2. Fill APY registration form\n3. Provide Aadhaar and mobile number\n4. Choose pension amount and contribution frequency\n5. Auto-debit from bank account starts",
+        "documents_required": [
+            "Aadhaar Card",
+            "Bank Account",
+            "Mobile Number"
+        ],
+        "official_link": "https://npscra.nsdl.co.in/scheme-details.php"
+    },
+    {
+        "id": "central_pmjdy",
+        "scheme_name": "PM Jan Dhan Yojana (Financial Inclusion)",
+        "state": "Central",
+        "category": "Financial Inclusion",
+        "description": "Pradhan Mantri Jan Dhan Yojana provides universal access to banking facilities with zero balance accounts.\nIncludes RuPay debit card, accident insurance, and overdraft facility.",
+        "eligibility": [
+            "Any Indian citizen above 10 years",
+            "No minimum balance required",
+            "One account per family initially",
+            "Existing account holders can get benefits transferred"
+        ],
+        "benefits": [
+            "Zero balance savings account",
+            "Free RuPay debit card",
+            "Accident insurance cover of \u20b92 lakh (death or disability)",
+            "Life insurance cover of \u20b930,000 (for accounts opened before Jan 2015)",
+            "Overdraft facility up to \u20b910,000 (after 6 months)",
+            "Direct benefit transfer of government subsidies"
+        ],
+        "how_to_apply": "1. Visit any bank branch or Bank Mitra\n2. Fill simplified account opening form\n3. Small accounts can be opened with self-certification\n4. Full KYC account with Aadhaar provides all benefits",
+        "documents_required": [
+            "Aadhaar Card (preferred for full KYC)",
+            "Or any one: Voter ID, Driving License, PAN, Passport",
+            "Passport size photograph"
+        ],
+        "official_link": "https://pmjdy.gov.in"
+    },
+    {
+        "id": "central_mudra_yojana",
+        "scheme_name": "PM MUDRA Yojana (Micro Business Loans)",
+        "state": "Central",
+        "category": "Employment",
+        "description": "Pradhan Mantri MUDRA Yojana provides loans up to \u20b910 lakh to micro and small enterprises.\nThree categories: Shishu (up to \u20b950,000), Kishore (\u20b950,000 to \u20b95 lakh), and Tarun (\u20b95 lakh to \u20b910 lakh).",
+        "eligibility": [
+            "Any Indian citizen with a business plan for non-farm income activity",
+            "Manufacturing, processing, trading, or service sector",
+            "Business should not be already financed by bank/financial institution",
+            "No collateral required for loans up to \u20b910 lakh"
+        ],
+        "benefits": [
+            "Loans from \u20b950,000 to \u20b910 lakh",
+            "No collateral or security required",
+            "Low interest rates (8-12% depending on bank)",
+            "Flexible repayment tenure (up to 5 years)",
+            "MUDRA Card for working capital needs"
+        ],
+        "how_to_apply": "1. Visit any bank, NBFC, or MFI\n2. Submit business plan and loan application\n3. KYC verification and assessment\n4. Loan sanctioned within 7-10 days",
+        "documents_required": [
+            "Identity Proof (Aadhaar/Voter ID/Passport)",
+            "Address Proof",
+            "Business plan/project report",
+            "Quotation for machinery (if applicable)",
+            "Passport size photographs"
+        ],
+        "official_link": "https://www.mudra.org.in"
+    },
+    {
+        "id": "central_pmsby",
+        "scheme_name": "PM Suraksha Bima Yojana (Accident Insurance)",
+        "state": "Central",
+        "category": "Insurance",
+        "description": "Pradhan Mantri Suraksha Bima Yojana provides accidental death and disability insurance cover at just \u20b920 per year.\nAvailable to all savings bank account holders aged 18-70 years.",
+        "eligibility": [
+            "Age between 18-70 years",
+            "Must have savings bank account",
+            "Aadhaar linked to bank account",
+            "One policy per person"
+        ],
+        "benefits": [
+            "\u20b92 lakh for accidental death",
+            "\u20b92 lakh for total permanent disability",
+            "\u20b91 lakh for partial permanent disability",
+            "Premium: Only \u20b920 per year (auto-debit from account)"
+        ],
+        "how_to_apply": "1. Visit bank branch or use net banking/mobile app\n2. Fill consent form for PMSBY\n3. Give auto-debit consent for \u20b920/year\n4. Policy renewed annually on 1st June",
+        "documents_required": [
+            "Aadhaar Card",
+            "Bank account passbook",
+            "Nominee details"
+        ],
+        "official_link": "https://jansuraksha.gov.in/PMSBY.aspx"
+    },
+    {
+        "id": "central_pmjjby",
+        "scheme_name": "PM Jeevan Jyoti Bima Yojana (Life Insurance)",
+        "state": "Central",
+        "category": "Insurance",
+        "description": "Pradhan Mantri Jeevan Jyoti Bima Yojana provides life insurance cover of \u20b92 lakh at just \u20b9436 per year.\nCovers death due to any reason for bank account holders aged 18-50 years.",
+        "eligibility": [
+            "Age between 18-50 years",
+            "Must have savings bank account",
+            "Aadhaar linked to bank account",
+            "Consent for auto-debit of premium"
+        ],
+        "benefits": [
+            "\u20b92 lakh life insurance cover",
+            "Covers death due to any reason",
+            "Premium: \u20b9436 per year (auto-debit)",
+            "Cover continues till age 55"
+        ],
+        "how_to_apply": "1. Visit bank branch or use net banking/mobile app\n2. Fill consent form for PMJJBY\n3. Give auto-debit consent for \u20b9436/year\n4. Policy renewed annually on 1st June",
+        "documents_required": [
+            "Aadhaar Card",
+            "Bank account passbook",
+            "Self-declaration of good health",
+            "Nominee details"
+        ],
+        "official_link": "https://jansuraksha.gov.in/PMJJBY.aspx"
+    },
+    {
+        "id": "central_nps",
+        "scheme_name": "National Pension System (NPS)",
+        "state": "Central",
+        "category": "Social Security",
+        "description": "National Pension System is a voluntary retirement savings scheme allowing systematic savings during working life.\nProvides tax benefits under Section 80C and 80CCD(1B) with market-linked returns.",
+        "eligibility": [
+            "Any Indian citizen aged 18-70 years",
+            "NRIs can also join",
+            "No income criteria",
+            "Voluntary contribution scheme"
+        ],
+        "benefits": [
+            "Market-linked returns (typically 9-12% historical)",
+            "Tax deduction up to \u20b91.5 lakh under 80C",
+            "Additional \u20b950,000 deduction under 80CCD(1B)",
+            "60% corpus tax-free at retirement",
+            "Annuity provides regular pension income"
+        ],
+        "how_to_apply": "1. Online: Visit enps.nsdl.com\n2. Complete eKYC using Aadhaar\n3. Choose pension fund managers and asset allocation\n4. Initial contribution minimum \u20b9500\nOffline: Visit bank or POP (Point of Presence)",
+        "documents_required": [
+            "Aadhaar Card",
+            "PAN Card",
+            "Bank account details",
+            "Passport size photograph"
+        ],
+        "official_link": "https://npscra.nsdl.co.in"
+    },
+    {
+        "id": "central_stand_up_india",
+        "scheme_name": "Stand Up India (SC/ST/Women Entrepreneurs)",
+        "state": "Central",
+        "category": "Employment",
+        "description": "Stand Up India provides bank loans between \u20b910 lakh and \u20b91 crore for greenfield enterprises by SC/ST/Women entrepreneurs.\nSupports manufacturing, services, or trading sector enterprises.",
+        "eligibility": [
+            "SC/ST entrepreneurs OR Women entrepreneurs",
+            "Age 18 years and above",
+            "Enterprise should be greenfield (new project)",
+            "Manufacturing, services, or trading sector",
+            "In case of non-individual, 51% shareholding by SC/ST/Women"
+        ],
+        "benefits": [
+            "Loans from \u20b910 lakh to \u20b91 crore",
+            "Composite loan for project + working capital",
+            "Repayment period up to 7 years",
+            "Moratorium of up to 18 months",
+            "Interest rate as per bank's lending policy"
+        ],
+        "how_to_apply": "1. Visit standupmitra.in portal\n2. Register and submit business plan\n3. Connect with nearest bank branch\n4. Loan processing within 15-30 days",
+        "documents_required": [
+            "Identity and Address Proof",
+            "Caste Certificate (for SC/ST)",
+            "Business plan/project report",
+            "Quotation for machinery",
+            "Land/premises documents"
+        ],
+        "official_link": "https://www.standupmitra.in"
+    },
+    {
+        "id": "tg_dalit_bandhu",
+        "scheme_name": "Dalit Bandhu (SC Empowerment)",
+        "state": "Telangana",
+        "category": "Social Welfare",
+        "description": "Dalit Bandhu is Telangana's flagship scheme providing \u20b910 lakh grant (not loan) to every Dalit family for starting a business.\nIt's the largest direct benefit scheme for SCs in India with 100% subsidy.",
+        "eligibility": [
+            "Must belong to Scheduled Caste (SC) community",
+            "Resident of Telangana",
+            "One beneficiary per family",
+            "Selection based on survey and verification"
+        ],
+        "benefits": [
+            "\u20b910,00,000 (10 lakh) as grant - NOT a loan",
+            "100% subsidy - no repayment required",
+            "Can be used for any income-generating activity",
+            "Training and handholding support provided"
+        ],
+        "how_to_apply": "1. Survey conducted by district administration\n2. Eligible families identified and verified\n3. Selection through transparent process\n4. Bank account opened and funds transferred\n5. Training provided for chosen enterprise",
+        "documents_required": [
+            "Caste Certificate (SC)",
+            "Aadhaar Card",
+            "Bank Account",
+            "Residence Proof",
+            "Income Certificate"
+        ],
+        "official_link": "https://dalitbandhu.telangana.gov.in"
+    },
+    {
+        "id": "ap_jagananna_vidya_deevena",
+        "scheme_name": "Jagananna Vidya Deevena (Education Fees)",
+        "state": "Andhra Pradesh",
+        "category": "Education",
+        "description": "Jagananna Vidya Deevena reimburses complete tuition and exam fees for students pursuing higher education.\nCovers ITI, Polytechnic, Degree, PG, and Professional courses in government and private colleges.",
+        "eligibility": [
+            "Parent's annual income below \u20b92.5 lakh",
+            "Student should have 75% attendance",
+            "Applicable for students from Class 9 to PG",
+            "Must be studying in recognized institution"
+        ],
+        "benefits": [
+            "100% reimbursement of tuition fees",
+            "100% reimbursement of exam fees",
+            "Covers professional courses (Engineering, Medical, etc.)",
+            "Amount paid directly to mother's account"
+        ],
+        "how_to_apply": "1. Apply through college/institution\n2. College verifies eligibility\n3. Fees reimbursed after each semester\n4. Track status on Jagananna Amma Vodi portal",
+        "documents_required": [
+            "Income Certificate (below \u20b92.5 lakh)",
+            "Mother's Aadhaar and bank account",
+            "Student's Aadhaar",
+            "Admission fee receipt",
+            "Previous year marks memo"
+        ],
+        "official_link": "https://jaganannavidyadeevena.apcfss.in"
+    },
+    {
+        "id": "ap_ysr_cheyutha",
+        "scheme_name": "YSR Cheyutha (Women Empowerment)",
+        "state": "Andhra Pradesh",
+        "category": "Women Welfare",
+        "description": "YSR Cheyutha provides \u20b975,000 (\u20b918,750 annually for 4 years) to women aged 45-60 from SC/ST/BC/Minority communities.\nAims to empower middle-aged women with financial support for livelihood.",
+        "eligibility": [
+            "Women aged 45-60 years",
+            "Must belong to SC/ST/BC/Minority community",
+            "Family annual income below \u20b92.5 lakh",
+            "Resident of Andhra Pradesh"
+        ],
+        "benefits": [
+            "Total \u20b975,000 over 4 years",
+            "\u20b918,750 per year",
+            "Direct transfer to bank account",
+            "Tied up with corporations for entrepreneurship"
+        ],
+        "how_to_apply": "1. Apply through village secretariat\n2. Verification of age, caste, and income\n3. Enrollment and bank account linkage\n4. Annual disbursement on specified date",
+        "documents_required": [
+            "Aadhaar Card",
+            "Age Proof",
+            "Caste Certificate",
+            "Income Certificate",
+            "Bank Account"
+        ],
+        "official_link": "https://ysrcheyutha.apcfss.in"
+    },
+    {
+        "id": "ka_gruha_lakshmi",
+        "scheme_name": "Gruha Lakshmi Yojana",
+        "state": "Karnataka",
+        "category": "Women Welfare",
+        "description": "Gruha Lakshmi provides \u20b92,000 per month to women heads of families in Karnataka.\nOne of the five guarantee schemes of the Karnataka government launched in 2023.",
+        "eligibility": [
+            "Woman must be head of household (or nominated woman)",
+            "Family should hold ration card (BPL/APL with income criteria)",
+            "Resident of Karnataka",
+            "One beneficiary per household"
+        ],
+        "benefits": [
+            "\u20b92,000 per month (\u20b924,000 per year)",
+            "Direct bank transfer",
+            "Beneficiary can choose bank account or Aadhaar-linked account",
+            "No upper age limit"
+        ],
+        "how_to_apply": "1. Apply through Seva Sindhu portal\n2. Or visit nearest Karnataka One/Gram One centers\n3. Verification through ration card database\n4. Amount credited monthly to bank account",
+        "documents_required": [
+            "Aadhaar Card",
+            "Ration Card",
+            "Bank Account details",
+            "Mobile Number"
+        ],
+        "official_link": "https://sevasindhuservices.karnataka.gov.in"
+    },
+    {
+        "id": "ka_anna_bhagya",
+        "scheme_name": "Anna Bhagya (Free Rice)",
+        "state": "Karnataka",
+        "category": "Food Security",
+        "description": "Anna Bhagya provides 10 kg free rice per person per month to BPL families in Karnataka.\nEnhanced from earlier 7 kg, this scheme ensures food security for poor families.",
+        "eligibility": [
+            "Must hold BPL/Antyodaya ration card",
+            "Resident of Karnataka",
+            "All members of BPL household eligible"
+        ],
+        "benefits": [
+            "10 kg free rice per person per month",
+            "Distribution through fair price shops",
+            "No cost to beneficiary",
+            "Automatic enrollment for BPL card holders"
+        ],
+        "how_to_apply": "Automatic for BPL card holders:\n1. Collect from nearest fair price shop\n2. Use ration card and biometric verification\n3. Monthly collection on assigned dates",
+        "documents_required": [
+            "BPL/Antyodaya Ration Card",
+            "Aadhaar for biometric verification"
+        ],
+        "official_link": "https://ahara.kar.nic.in"
+    },
+    {
+        "id": "mh_ladki_bahin",
+        "scheme_name": "Ladki Bahin Yojana (Maharashtra)",
+        "state": "Maharashtra",
+        "category": "Women Welfare",
+        "description": "Ladki Bahin Yojana provides \u20b91,500 per month to women from poor families in Maharashtra.\nLaunched in 2024 to support women's financial independence and empowerment.",
+        "eligibility": [
+            "Women aged 21-65 years",
+            "Family income below \u20b92.5 lakh per year",
+            "Resident of Maharashtra",
+            "Should not be government employee"
+        ],
+        "benefits": [
+            "\u20b91,500 per month (\u20b918,000 per year)",
+            "Direct bank transfer",
+            "Amount being increased progressively",
+            "Financial independence for women"
+        ],
+        "how_to_apply": "1. Apply online through Ladki Bahin portal\n2. Or visit nearest Setu/CSC center\n3. Submit required documents\n4. Verification by local authorities",
+        "documents_required": [
+            "Aadhaar Card",
+            "Domicile Certificate",
+            "Income Certificate",
+            "Bank Account",
+            "Passport size photo"
+        ],
+        "official_link": "https://ladkibahin.maharashtra.gov.in"
+    },
+    {
+        "id": "tn_kalaignar_magalir",
+        "scheme_name": "Kalaignar Magalir Urimai Thogai",
+        "state": "Tamil Nadu",
+        "category": "Women Welfare",
+        "description": "Kalaignar Magalir Urimai Thogai (Women's Right to Income) provides \u20b91,000 per month to women heads of families.\nPart of Tamil Nadu government's welfare initiatives for women's empowerment.",
+        "eligibility": [
+            "Women who are head of household",
+            "Family income below specified limit",
+            "Resident of Tamil Nadu",
+            "Should hold ration card"
+        ],
+        "benefits": [
+            "\u20b91,000 per month",
+            "Direct bank transfer",
+            "Regular monthly payment",
+            "Covers all eligible women in the state"
+        ],
+        "how_to_apply": "1. Apply through Tamil Nadu e-Sevai portal\n2. Or visit nearest Taluk office\n3. Verification through ration card\n4. Bank account credited monthly",
+        "documents_required": [
+            "Aadhaar Card",
+            "Ration Card",
+            "Bank Account",
+            "Income Certificate"
+        ],
+        "official_link": "https://tnpds.gov.in"
+    },
+    {
+        "id": "central_pmmvy",
+        "scheme_name": "PM Matru Vandana Yojana (PMMVY)",
+        "state": "Central",
+        "category": "Women Welfare",
+        "description": "Pradhan Mantri Matru Vandana Yojana provides financial incentive of \u20b95,000 to pregnant women and lactating mothers for the first living child.\nIt partially compensates for wage loss so that women can take adequate rest before and after delivery.",
+        "eligibility": [
+            "Pregnant women and Lactating Mothers (PW&LM)",
+            "Must have their first living child",
+            "Age of applicant must be at least 19 years",
+            "Not a government employee"
+        ],
+        "benefits": [
+            "Total \u20b95,000 in three installments",
+            "1st Installment (\u20b91,000): On registration of pregnancy",
+            "2nd Installment (\u20b92,000): After 6 months of pregnancy (at least one ANC)",
+            "3rd Installment (\u20b92,000): After childbirth registration and first cycle of vaccination",
+            "Direct Benefit Transfer (DBT) to bank account"
+        ],
+        "how_to_apply": "1. Register at Anganwadi Centre (AWC) or approved Health Facility\n2. Fill Form 1-A (for 1st installment)\n3. Submit document proofs\n4. Subsequent forms for later installments as milestones reached",
+        "documents_required": [
+            "Mother and Child Protection (MCP) Card",
+            "Aadhaar Card of Mother and Husband",
+            "Bank passbook of Mother",
+            "Child Birth Certificate (for 3rd installment)"
+        ],
+        "official_link": "https://pmmvy.nic.in"
+    },
+    {
+        "id": "central_pm_vishwakarma",
+        "scheme_name": "PM Vishwakarma",
+        "state": "Central",
+        "category": "Employment",
+        "description": "PM Vishwakarma provides end-to-end support to artisans and craftspeople working with their hands and tools.\nIt covers 18 traditional trades including carpenters, blacksmiths, goldsmiths, potters, etc.",
+        "eligibility": [
+            "Artisan/Craftsperson working with hands and tools",
+            "Engaged in one of the 18 family-based traditional trades",
+            "Minimum age 18 years",
+            "Should not have availed similar loan in past 5 years"
+        ],
+        "benefits": [
+            "Recognition: PM Vishwakarma Certificate and ID Card",
+            "Skill Upgradation: Basic (5-7 days) and Advanced training with stipend of \u20b9500/day",
+            "Toolkit Incentive: Up to \u20b915,000 grant",
+            "Credit Support: Collateral-free loans up to \u20b91 lakh (Tranche 1) and \u20b92 lakh (Tranche 2) at 5% interest",
+            "Incentive for Digital Transactions and Marketing Support"
+        ],
+        "how_to_apply": "1. Register on PM Vishwakarma Portal (pmvishwakarma.gov.in) through CSC\n2. Verification by Gram Panchayat/ULB\n3. District Implementation Committee approval\n4. Screening Committee final approval",
+        "documents_required": [
+            "Aadhaar Card",
+            "Mobile Number",
+            "Bank Details",
+            "Ration Card (mandatory for family details)"
+        ],
+        "official_link": "https://pmvishwakarma.gov.in"
+    },
+    {
+        "id": "tg_maha_lakshmi",
+        "scheme_name": "Maha Lakshmi Scheme (Free Bus Travel)",
+        "state": "Telangana",
+        "category": "Women Welfare",
+        "description": "Maha Lakshmi scheme provides free travel for girls and women of all ages and transgender persons in TSRTC buses within Telangana state limits.\nApplicable in Palle Velugu and Express buses.",
+        "eligibility": [
+            "Girls and women of all ages",
+            "Transgender persons",
+            "Must be resident of Telangana (domicile)",
+            "Valid for travel within Telangana state borders"
+        ],
+        "benefits": [
+            "Zero ticket fare in Palle Velugu and Express buses",
+            "Unlimited travel within the state",
+            "Applicable in City Ordinary and Metro Express buses in Hyderabad",
+            "Zero ticket issued by conductor on presenting ID"
+        ],
+        "how_to_apply": "No application required for travel.\nJust show valid ID proof to the conductor.\nFor \u20b92500 financial assistance component (separate part): Apply via Praja Palana.",
+        "documents_required": [
+            "Valid ID card with address proof (Aadhaar, Voter ID, etc.) to prove Telangana residency"
+        ],
+        "official_link": "https://transport.telangana.gov.in"
+    },
+    {
+        "id": "tg_gruha_jyothi",
+        "scheme_name": "Gruha Jyothi (Free Electricity)",
+        "state": "Telangana",
+        "category": "Energy",
+        "description": "Gruha Jyothi scheme provides free electricity up to 200 units per month for eligible households in Telangana.\nAims to reduce the financial burden on families.",
+        "eligibility": [
+            "Domestic household connection (Category LT-1)",
+            "Monthly consumption should be less than 200 units (average annual)",
+            "One meter per household",
+            "Must have Aadhaar linked to service number"
+        ],
+        "benefits": [
+            "Zero electricity bill if consumption is up to 200 units",
+            "Subsidy directly applied to the bill",
+            "No payment required for eligible consumption"
+        ],
+        "how_to_apply": "1. Apply through Praja Palana (offline/online)\n2. Submit application with unique service number (USC)\n3. Verify Aadhaar linkage\n4. Benefit starts from next billing cycle after approval",
+        "documents_required": [
+            "Electricity Bill (with USC Number)",
+            "Aadhaar Card",
+            "White Ration Card (Food Security Card)"
+        ],
+        "official_link": "https://prajapalana.telangana.gov.in"
+    },
+    {
+        "id": "tg_aarogyasri",
+        "scheme_name": "Rajiv Aarogyasri (Health Insurance)",
+        "state": "Telangana",
+        "category": "Healthcare",
+        "description": "Rajiv Aarogyasri Scheme provides financial protection to families living below poverty line up to \u20b910 lakh in a year for the treatment of serious ailments requiring hospitalization and surgery.",
+        "eligibility": [
+            "Families with White Ration Card (BPL)",
+            "Resident of Telangana",
+            "Data available in Civil Supplies Department database"
+        ],
+        "benefits": [
+            "Coverage up to \u20b910 lakh per family per year",
+            "Cashless treatment in network hospitals",
+            "Covers 949 medical and surgical procedures",
+            "Follow-up therapies for specific procedures"
+        ],
+        "how_to_apply": "1. Automatic enrollment for White Ration Card holders\n2. Check status using Ration Card number\n3. Visit network hospital with Aarogyasri Card / Food Security Card",
+        "documents_required": [
+            "Aadhaar Card",
+            "White Ration Card / Food Security Card",
+            "Aarogyasri Health Card (if issued)"
+        ],
+        "official_link": "https://aarogyasri.telangana.gov.in"
+    },
+    {
+        "id": "hyd_ghmc_water",
+        "scheme_name": "GHMC 20KL Free Drinking Water Scheme",
+        "city": "Hyderabad",
+        "state": "Telangana",
+        "category": "Infrastructure",
+        "description": "GHMC provides 20,000 liters (20KL) of free drinking water per month to all domestic slum and non-slum households in Hyderabad under HMWSSB.",
+        "eligibility": [
+            "Domestic households within Greater Hyderabad Municipal Corporation (GHMC) limits",
+            "Must have a valid water connection under HMWSSB",
+            "Aadhaar linkage is mandatory",
+            "Functional water meter installed (for non-slum households)"
+        ],
+        "benefits": [
+            "Free drinking water up to 20,000 liters per month",
+            "Zero water bill if consumption is within limits"
+        ],
+        "how_to_apply": "1. Link Aadhaar with your Customer Account Number (CAN) on HMWSSB portal.\n2. Ensure proper functioning of water meter.\n3. Subsidy is automatically applied to monthly bills.",
+        "documents_required": [
+            "Aadhaar Card",
+            "Water Bill / CAN Number"
+        ],
+        "official_link": "https://www.hyderabadwater.gov.in"
+    }
+]

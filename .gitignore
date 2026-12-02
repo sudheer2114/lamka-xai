@@ -1,0 +1,77 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment variables
+.env
+.env.local
+.env.*
+!.env.example
+
+# Node/Frontend
+node_modules/
+frontend/node_modules/
+npm-debug.log
+yarn-error.log
+.next/
+dist/
+frontend/dist/
+build/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+chroma_data/
+data/chroma_db/
+backend/data/chroma_db/
+backend/static/audio/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Temp files
+*.tmp
+.cache/
+
+.env
+*.env
+backend/venv/
+frontend/venv/
+__pycache__/
